@@ -1,5 +1,8 @@
 {
   "projects": {
-    "default": "mina-healthcare"
-  }
+    "default": "mina-healthcare",
+    "staging": "mina-20a4a"
+  },
+  "targets": {},
+  "etags": {}
 }
