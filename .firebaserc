@@ -1,6 +1,6 @@
 {
   "projects": {
-    "default": "mina-healthcare",
+    "default": "mina-20a4a",
     "staging": "mina-20a4a"
   },
   "targets": {},
